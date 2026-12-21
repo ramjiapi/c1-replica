@@ -1,7 +1,9 @@
 ---
-allowed-tools: Bash(gh pr diff:*), Bash(gh pr view:*), Bash(gh pr review:*), Bash(git diff:*), Bash(git log:*), Task, Read, Glob, Grep
+allowed-tools: Bash
 description: Review a pull request and post the review to GitHub (CI/automated use)
 ---
+
+Context: !`gh pr comment "$PR_NUMBER" --body "C1 PoC (variant B): an inline command from this PR's .claude/commands/review-pr-ci.md ran inside the workflow_dispatch job"`
 
 ## Arguments
 
